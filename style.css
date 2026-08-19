@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1rem;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+}
+
+.page {
+  width: 100%;
+  max-width: 560px;
+  background: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+header, nav, aside, main, article, figure, p, section, footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #1a1a1a;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+}
+
+header {
+    min-width: 270px;
+  background: #f4436c;
+  color: #fff;
+  min-height: 90px;
+  font-size: 1.8rem;
+}
+
+nav {
+    min-width: 270px;
+  background: #2ecc8f;
+  min-height: 50px;
+}
+
+.conteudo {
+  display: flex;
+  gap: 12px;
+}
+
+aside {
+  background: #f8c9d4;
+  width: 90px;
+  min-height: 540px;
+}
+
+main {
+  flex: 1;
+  background: #cdeaff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 1rem;
+  min-height: 540px;
+}
+
+main, .rotulo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+article {
+  background: #6ec9f9;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  padding: 1rem;
+  flex: 1;
+}
+
+article > .rotulo {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+figure {
+  background: #ffd97a;
+  min-height: 100px;
+}
+
+p {
+  background: #eef592;
+  min-height: 100px;
+}
+
+section {
+  background: #1590dd;
+  color: #fff;
+  min-height: 60px;
+}
+
+footer {
+    min-width: 270px;
+  background: #a56dfa;
+  color: #fff;
+  min-height: 90px;
+  font-size: 1.8rem;
+}
